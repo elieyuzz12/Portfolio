@@ -2,8 +2,8 @@
 
 A personal portfolio website for my final project. I am a BSIT student (3-3) at Cavite State University – Bacoor Campus who repairs mobile phones and computers, and I am aiming for a technical support role.
 
-**Live site:** https://elieyuzz12.github.io/elezar-condino/
-**Source code:** https://github.com/elieyuzz12/elezar-condino
+**Live site:** https://elieyuzz12.github.io/Portfolio/
+**Source code:** https://github.com/elieyuzz12/Portfolio
 
 ## What is on the site
 
