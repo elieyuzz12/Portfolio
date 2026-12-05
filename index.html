@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jesus Elezar A. Condino | IT Portfolio</title>
+<meta name="description" content="Portfolio of Jesus Elezar A. Condino, a BSIT student who repairs phones and computers and is aiming for a technical support role.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+  :root {
+    --bg: #f2f5f7; --surface: #ffffff; --fg: #121e29; --muted: #55677a; --line: #d5dde4;
+    --accent: #0a6c8b; --accent-ink: #ffffff; --accent-soft: #dcedf3;
+    --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+    --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d1519; --surface: #141f25; --fg: #e6eef3; --muted: #94a7b5; --line: #26363f;
+            --accent: #4fc0e0; --accent-ink: #06222c; --accent-soft: #123340;
+            color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.6; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: var(--accent-ink); padding: 8px 12px; border-radius: 6px; z-index: 5; }
+  .skip:focus { left: 8px; }
+  .wrap { max-width: 960px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+  .label { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+
+  .bar { border-bottom: 1px solid var(--line); }
+  .bar .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; justify-content: space-between; padding-block: 14px; }
+  .bar nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+  .bar nav a { color: var(--fg); text-decoration: none; font-size: 14px; font-weight: 500; }
+  .bar nav a:hover { color: var(--accent); }
+
+  .hero { padding-block: 56px 48px; }
+  .hero h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.2rem, 7vw, 4.2rem); line-height: 1.04; letter-spacing: -0.02em; margin: 14px 0 16px; text-wrap: balance; }
+  .role { font-family: var(--font-display); font-size: clamp(1.1rem, 2.6vw, 1.45rem); color: var(--accent); font-weight: 500; margin: 0 0 16px; }
+  .lede { max-width: 60ch; margin: 0 0 26px; color: var(--muted); font-size: 1.05rem; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { font: 600 15px var(--font-body); padding: 11px 18px; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--accent); color: var(--accent-ink); text-decoration: none; display: inline-block; }
+  .btn.ghost { background: transparent; color: var(--accent); }
+  .btn:hover { filter: brightness(1.08); }
+
+  section { padding-block: 44px; border-top: 1px solid var(--line); }
+  h2 { font-family: var(--font-display); font-size: clamp(1.5rem, 3.5vw, 2rem); letter-spacing: -0.01em; margin: 6px 0 22px; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; min-width: 0; }
+  .card h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 6px 0 12px; line-height: 1.3; }
+  .card dl { margin: 0; display: grid; gap: 10px; font-size: 15px; }
+  .card dt { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .card dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+  .tag { font-family: var(--font-mono); font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; padding: 3px 9px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .chips li { font-size: 14px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); }
+  .card h3.small { font-size: 1.05rem; margin-top: 0; }
+  ul.plain { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+  .certs { display: grid; gap: 12px; margin-top: 16px; }
+  .certs img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+  footer { padding-block: 28px 44px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar">
+  <div class="wrap">
+    <span class="label">Open to tech support roles</span>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="label">IT Portfolio</span>
+    <h1>Jesus Elezar A. Condino</h1>
+    <p class="role">Aspiring Technical Support Specialist</p>
+    <p class="lede">I repair mobile phones and computers: screens, batteries, motherboards and internal parts. I want to start my IT career on a tech support desk and keep learning from real problems.</p>
+    <div class="links">
+      <a class="btn" href="https://github.com/elieyuzz12">GitHub</a>
+      <a class="btn ghost" href="resume.pdf">Resume</a>
+      <a class="btn ghost" href="mailto:elezarcondino50@gmail.com">Email</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section id="projects">
+    <div class="wrap">
+      <span class="label">Selected work</span>
+      <h2>Projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <span class="tag">Phone repair</span>
+          <h3>Phone screen (LCD) replacement</h3>
+          <dl>
+            <div><dt>Problem solved</dt><dd>Phones with cracked, blank or unresponsive screens.</dd></div>
+            <div><dt>My role</dt><dd>I did the full job myself: opened the phone, replaced the screen and tested display and touch.</dd></div>
+          </dl>
+        </article>
+
+        <article class="card">
+          <span class="tag">Phone repair</span>
+          <h3>Phone battery replacement</h3>
+          <dl>
+            <div><dt>Problem solved</dt><dd>Phones that drain quickly, shut off or do not charge properly.</dd></div>
+            <div><dt>My role</dt><dd>I replaced the battery myself and checked that the phone charged and held power.</dd></div>
+          </dl>
+        </article>
+
+        <article class="card">
+          <span class="tag">Phone repair</span>
+          <h3>Phone motherboard repair</h3>
+          <dl>
+            <div><dt>Problem solved</dt><dd>Phones that would not power on or charge.</dd></div>
+          </dl>
+        </article>
+
+        <article class="card">
+          <span class="tag">Computer repair</span>
+          <h3>PC troubleshooting and repair</h3>
+          <dl>
+            <div><dt>Problem solved</dt><dd>Computers that would not start, showed no display or ran badly.</dd></div>
+            <div><dt>My role</dt><dd>I checked the unit, found the faulty part and fixed or replaced it.</dd></div>
+          </dl>
+        </article>
+
+        <article class="card">
+          <span class="tag">Web</span>
+          <h3>This portfolio website</h3>
+          <dl>
+            <div><dt>Problem solved</dt><dd>Show my repair work and skills to employers in one place.</dd></div>
+            <div><dt>Tech stack</dt><dd>HTML and CSS, hosted on GitHub Pages.</dd></div>
+            <div><dt>My role</dt><dd>I wrote the content, set up the repository and deployed the site. An AI assistant helped with the layout code.</dd></div>
+            <div><dt>Links</dt><dd><a href="https://github.com/elieyuzz12/elezar-condino">Source code</a> · <a href="https://elieyuzz12.github.io/elezar-condino/">Live site</a></dd></div>
+          </dl>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <span class="label">What I work with</span>
+      <h2>Technical skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3 class="small">Mobile phone repair</h3>
+          <ul class="chips"><li>LCD replacement</li><li>Battery replacement</li><li>Motherboard repair</li><li>Fault diagnosis</li></ul>
+        </div>
+        <div class="card">
+          <h3 class="small">Computer hardware</h3>
+          <ul class="chips"><li>Troubleshooting</li><li>Replacing internal parts</li><li>Checking unit components</li></ul>
+        </div>
+        <div class="card">
+          <h3 class="small">Security awareness</h3>
+          <ul class="chips"><li>Cybersecurity basics</li><li>IoT security basics</li></ul>
+        </div>
+        <div class="card">
+          <h3 class="small">Working with people</h3>
+          <ul class="chips"><li>Explaining the fault</li><li>Customer service</li><li>English and Filipino</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <span class="label">Background</span>
+      <h2>Experience and credentials</h2>
+      <div class="grid">
+        <div class="card">
+          <h3 class="small">Experience</h3>
+          <ul class="plain">
+            <li>Phone and computer repair for customers, working from home.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="small">Education</h3>
+          <ul class="plain">
+            <li><strong>Cavite State University (CvSU) – Bacoor Campus</strong><br>Bachelor of Science in Information Technology (BSIT)<br>Year and section: 3-3</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 class="small">Certificates and webinars</h3>
+          <ul class="plain">
+            <li><strong>Connected but Protected: Cybersecurity and Digital Security in the Internet of Things</strong><br>Certificate of Participation · 2-hour online webinar · September 26, 2026 · Ethel Programming Computer Programming Services</li>
+            <li><strong>Cloud IoT Cybersecurity: Protecting the Data in Connected System</strong><br>Certificate of Participation · 1-hour online webinar · September 22, 2026 · Ethel Programming Computer Programming Services</li>
+          </ul>
+          <div class="certs">
+            <a href="cert-cybersecurity-iot.jpg"><img src="cert-cybersecurity-iot.jpg" alt="Certificate of Participation for the webinar Connected but Protected, September 26, 2026" loading="lazy"></a>
+            <a href="cert-cloud-iot.jpg"><img src="cert-cloud-iot.jpg" alt="Certificate of Participation for the webinar Cloud IoT Cybersecurity, September 22, 2026" loading="lazy"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <span class="label">Get in touch</span>
+      <h2>Contact</h2>
+      <p>Email me about a tech support role or a repair question.</p>
+      <p><a class="btn" href="mailto:elezarcondino50@gmail.com">elezarcondino50@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Jesus Elezar A. Condino</div>
+</footer>
+</body>
+</html>
